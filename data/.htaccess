@@ -1,0 +1,2 @@
+# 名前とEmailが入ったdata.csvを、URLから直接開けないようにする
+Require all denied

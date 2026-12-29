@@ -1,0 +1,3 @@
+# 回答データ（名前・Email）は公開しない
+data/*.csv
+.DS_Store
