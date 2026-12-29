@@ -9,7 +9,7 @@
 - `read.php`（データ表示）：満足度の平均と、質問ごとの横棒グラフ、回答一覧の表を表示します。
 
 ## ③アプリのデプロイURL
-（デプロイ後に記入）
+https://azuredingo7.sakura.ne.jp/kadai06-survey/
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
 - なし
