@@ -23,11 +23,12 @@ https://azuredingo7.sakura.ne.jp/kadai06-survey/
 - **選択肢を1か所にまとめた**：`funcs.php` の配列を書きかえると、入力画面とグラフの両方が変わります。
 
 ## ⑥難しかった点・次回トライしたいこと（又は機能）
-- （自分の言葉で記入）
+- サーバーのセットアップが地味に時間かかった
+- PHPファイルがすごく簡素に見えてしまうが、jsで書いていた処理をどのように行なっているのか、分かるようになりたい
 
 ## ⑦フリー項目（感想、シェアしたいこと等なんでも）
 - [感想]
-  - （自分の言葉で記入）
+  - 期限過ぎてしまい申し訳ありませんでした。
 - [参考記事]
   - 1. [PHPマニュアル：fputcsv](https://www.php.net/manual/ja/function.fputcsv.php)
   - 2. [PHPマニュアル：htmlspecialchars](https://www.php.net/manual/ja/function.htmlspecialchars.php)
